@@ -21,9 +21,9 @@ Software Developer with experience building enterprise applications and scalable
 
 ### Databases
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Tools & Platforms
 
