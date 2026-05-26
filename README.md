@@ -16,15 +16,17 @@ Software Developer with experience building enterprise applications and scalable
 ### Languages & Frameworks
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cs,typescript,angular" />
+  <img src="https://skillicons.dev/icons?i=java,cs,spring,dotnet,nodejs,ts,js,git" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=.net&logoColor=white" />
 </p>
 
 ### Databases
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
 ### Tools & Platforms
