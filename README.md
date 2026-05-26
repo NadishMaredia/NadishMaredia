@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi there, I'm Nadish Maredia 👋
 
-<!--
-**NadishMaredia/NadishMaredia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
 
-Here are some ideas to get you started:
+Software Developer with experience building enterprise applications and scalable solutions using modern technologies. Passionate about creating reliable, maintainable, and efficient software while continuously learning and improving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on trading application for one of the top bank in Canada.
+- 🌱 Learning Cloud, Data Structure, System Design, and AL/ML.
+- 💡 Interested in Software Architecture, Backend Development, and Cloud Technologies
+- 📍 Toronto, Canada
+
+---
+
+## 🚀 Tech Stack
+
+### Languages & Frameworks
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,cs,typescript,angular" />
+</p>
+
+### Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/OpenShift-E00?style=for-the-badge&logo=redhatopenshift&logoColor=white" />
+</p>
+
+---
+
+## 🛠 Core Competencies
+
+- Java Development
+- Spring Boot
+- Angular Development
+- C# / .NET
+- TypeScript
+- REST API Development
+- SQL & Database Design
+- Git Version Control
+- OpenShift Deployments
+- Agile Development
+- Application Support & Maintenance
+
+---
+
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nadish-maredia)
+
+---
+
+### 💭 Favorite Quote
+
+> "First, solve the problem. Then, write the code."
+> — John Johnson
